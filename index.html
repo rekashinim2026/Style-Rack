@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleRack</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+  <h1>Style<span>Rack</span></h1>
+
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="#filters" onclick="document.querySelector('[data-cat=Men]').click()">Men</a>
+    <a href="#filters" onclick="document.querySelector('[data-cat=Women]').click()">Women</a>
+    <a href="#filters" onclick="document.querySelector('[data-cat=Kids]').click()">Kids</a>
+  </nav>
+
+  <a href="#cart-items" class="cart-badge">
+    🛒 Cart (<span id="cart-count">0</span>)
+  </a>
+</header>
+  <section class="hero">
+  <div class="hero-content">
+    <p class="hero-tag">YOUR STYLE, YOUR STORY</p>
+    <h2>Discover Your Perfect Style</h2>
+    <p>Explore the latest fashion trends for Men, Women and Kids.</p>
+    <a href="#product-grid" class="shop-now">SHOP NOW</a>
+  </div>
+</section>
+  <section class="controls">
+    <div id="filters">
+      <button class="filter-btn active" data-cat="All">All</button>
+      <button class="filter-btn" data-cat="Men">Men</button>
+      <button class="filter-btn" data-cat="Women">Women</button>
+      <button class="filter-btn" data-cat="Kids">Kids</button>
+    </div>
+    <input type="text" id="search" placeholder="Search clothes...">
+  </section>
+
+  <main class="layout">
+    <div id="product-grid"></div>
+
+    <aside class="cart-panel">
+      <h3>Your Cart</h3>
+      <div id="cart-items"></div>
+      <div class="coupon">
+        <input type="text" id="coupon" placeholder="Coupon code">
+        <button id="apply-coupon">Apply</button>
+      </div>
+      <p id="coupon-msg"></p>
+      <h3 class="total">Total: ₹<span id="cart-total">0</span></h3>
+      <button id="checkout-btn">Checkout</button>
+      <p id="order-msg"></p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2026 StyleRack | ShadowCode 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
